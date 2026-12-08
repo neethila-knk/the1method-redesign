@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/ecommerce.css">
   <link rel="stylesheet" href="css/cms-inspector.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
@@ -30,13 +31,61 @@
     <div class="container navbar-inner">
       <a href="index.html" class="nav-brand" data-cms-field="brand_name">The 1 Method</a>
 
-      <ul class="nav-menu">
-        <li><a href="index.html#methodology" class="nav-link" data-cms-field="menu_item_1">Methodology</a></li>
-        <li><a href="index.html#academy" class="nav-link" data-cms-field="menu_item_2">Academy</a></li>
-        <li><a href="index.html#healing" class="nav-link" data-cms-field="menu_item_3">Healing</a></li>
-        <li><a href="index.html#community" class="nav-link" data-cms-field="menu_item_4">Community</a></li>
-        <li><a href="index.html#journal" class="nav-link" data-cms-field="menu_item_5">Articles</a></li>
-        <li><a href="store.html" class="nav-link active" data-cms-field="menu_item_store" style="color: var(--color-secondary); font-weight: 700;">Store</a></li>
+            <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link" data-cms-field="menu_home">Home</a></li>
+
+        <li class="nav-item-dropdown">
+          <a href="the-one-method.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_method">Method <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="the-one-method.html" class="nav-dropdown-link"><span class="nav-dropdown-title">The One Method</span><span class="nav-dropdown-desc">Spiritual medicine, diagnostics & benefits</span></a>
+            <a href="about-osie.html" class="nav-dropdown-link"><span class="nav-dropdown-title">About Osie Steinberg</span><span class="nav-dropdown-desc">40 years in physiotherapy & spiritual healing</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item-dropdown">
+          <a href="courses.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_courses">Courses <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="courses.html" class="nav-dropdown-link"><span class="nav-dropdown-title">5-Level Curriculum</span><span class="nav-dropdown-desc">Aura, Spirit, Soul, Divine Soul & Human Angel</span></a>
+            <a href="course-registration.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Course Registration & Tuition</span><span class="nav-dropdown-desc">Tuition schedule, sessions & enrollment</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item-dropdown">
+          <a href="five-gifts-for-life.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_seminars">Seminars <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="five-gifts-for-life.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Five Gifts for Life</span><span class="nav-dropdown-desc">2-day practical & digital healing seminar</span></a>
+            <a href="12-original-lessons.html" class="nav-dropdown-link"><span class="nav-dropdown-title">12 Original Lessons of Humanity</span><span class="nav-dropdown-desc">Clearing primary soul lessons & karma</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item-dropdown">
+          <a href="orthopedic-conditions.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_treatments">Treatments <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="orthopedic-conditions.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Orthopedic & Clinical Conditions</span><span class="nav-dropdown-desc">Neurology, pediatrics, oncology & pregnancy</span></a>
+            <a href="private-sessions.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Private Sessions</span><span class="nav-dropdown-desc">1-on-1 energetic healing & booking procedure</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item-dropdown">
+          <a href="channeling.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_channeling">Channeling <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="channeling.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Celestial Channeling Course</span><span class="nav-dropdown-desc">5-day high spiritual channeling training</span></a>
+            <a href="light-laws-of-creation.html" class="nav-dropdown-link"><span class="nav-dropdown-title">The "Light Laws of Creation"</span><span class="nav-dropdown-desc">Activation for souls in the New Age</span></a>
+            <a href="elevation-of-humanity.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Elevation of Humanity</span><span class="nav-dropdown-desc">4.4.4 Universal gate opening channeling</span></a>
+            <a href="coronavirus-bigger-picture.html" class="nav-dropdown-link"><span class="nav-dropdown-title">The Bigger Picture</span><span class="nav-dropdown-desc">A message from the Creator & Archangels</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item-dropdown">
+          <a href="lectures.html" class="nav-link nav-dropdown-trigger" data-cms-field="menu_media">Media & Events <span class="material-symbols-outlined nav-chevron">expand_more</span></a>
+          <div class="nav-dropdown-panel">
+            <a href="lectures.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Audio & Video Lectures</span><span class="nav-dropdown-desc">Complete library of teachings & meditations</span></a>
+            <a href="events.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Upcoming Events</span><span class="nav-dropdown-desc">International courses & seminar schedule</span></a>
+            <a href="contact.html" class="nav-dropdown-link"><span class="nav-dropdown-title">Contact Us</span><span class="nav-dropdown-desc">Direct inquiries & clinic details</span></a>
+          </div>
+        </li>
+
+        <li><a href="store.html" class="nav-link" data-cms-field="menu_item_store" style="color: var(--color-secondary); font-weight: 700;">Store</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -96,16 +145,34 @@
       <span class="nav-brand">The 1 Method</span>
       <button class="drawer-close btn-icon" aria-label="Close Drawer"><span class="material-symbols-outlined">close</span></button>
     </div>
-    <ul style="list-style:none; display:flex; flex-direction:column; gap: 1.5rem; margin-bottom: 2rem;">
-      <li><a href="index.html#methodology" class="nav-link">Methodology</a></li>
-      <li><a href="index.html#academy" class="nav-link">Academy</a></li>
-      <li><a href="index.html#healing" class="nav-link">Healing</a></li>
-      <li><a href="index.html#community" class="nav-link">Community</a></li>
-      <li><a href="index.html#journal" class="nav-link">Articles</a></li>
-      <li><a href="store.html" class="nav-link active" style="color:var(--color-secondary); font-weight:700;">Store & Apparatus</a></li>
-      <li><a href="catalog.html" class="nav-link">Shop All Catalog</a></li>
-      <li><a href="cart.html" class="nav-link">Shopping Cart</a></li>
-    </ul>
+        <div style="display:flex; flex-direction:column; gap: 0.5rem; margin-bottom: 1.5rem;">
+      <a href="index.html" class="nav-link" style="font-weight:600;">Home</a>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Method <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="the-one-method.html" class="nav-link">The One Method</a><a href="about-osie.html" class="nav-link">About Osie Steinberg</a></div>
+      </div>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Courses <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="courses.html" class="nav-link">5-Level Curriculum</a><a href="course-registration.html" class="nav-link">Course Registration & Tuition</a></div>
+      </div>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Seminars <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="five-gifts-for-life.html" class="nav-link">Five Gifts for Life</a><a href="12-original-lessons.html" class="nav-link">12 Original Lessons of Humanity</a></div>
+      </div>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Treatments <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="orthopedic-conditions.html" class="nav-link">Orthopedic & Clinical Conditions</a><a href="private-sessions.html" class="nav-link">Private Sessions</a></div>
+      </div>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Channeling <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="channeling.html" class="nav-link">Celestial Channeling Course</a><a href="light-laws-of-creation.html" class="nav-link">The "Light Laws of Creation"</a><a href="elevation-of-humanity.html" class="nav-link">Elevation of Humanity</a><a href="coronavirus-bigger-picture.html" class="nav-link">The Bigger Picture</a></div>
+      </div>
+      <div class="drawer-group">
+        <button class="drawer-group-btn" type="button">Media & Events <span class="material-symbols-outlined">expand_more</span></button>
+        <div class="drawer-submenu"><a href="lectures.html" class="nav-link">Audio & Video Lectures</a><a href="events.html" class="nav-link">Upcoming Events</a><a href="contact.html" class="nav-link">Contact Us</a></div>
+      </div>
+      <a href="store.html" class="nav-link" style="color:var(--color-secondary); font-weight:700;">Store & Apparatus</a>
+    </div>
     <div style="margin-top: auto; display:flex; flex-direction:column; gap: 1rem;">
       <!-- Luxury Tactile Mobile Drawer Language Chips -->
       <div class="drawer-lang-section">

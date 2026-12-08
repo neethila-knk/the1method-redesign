@@ -480,6 +480,9 @@ class The1MethodStoreComponent {
     this.lang = options.lang || attrLang || (docLang === 'he' || docLang === 'es' ? docLang : 'en');
     this.dir = options.dir || attrDir || (this.lang === 'he' ? 'rtl' : docDir);
     this.theme = options.theme || this.container.getAttribute('data-theme') || 'auto';
+    this.assetsBaseUrl = options.assetsBaseUrl !== undefined
+      ? options.assetsBaseUrl
+      : (this.container.getAttribute('data-assets-base') || '');
 
     // Apply custom design system tokens if provided in options
     if (options.colors) {
@@ -519,6 +522,19 @@ class The1MethodStoreComponent {
   t(key) {
     const dict = TRANSLATIONS[this.lang] || TRANSLATIONS.en;
     return dict[key] || TRANSLATIONS.en[key] || key;
+  }
+
+  resolveImg(path) {
+    if (!path) return '';
+    if (path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:') || path.startsWith('blob:')) {
+      return path;
+    }
+    if (this.assetsBaseUrl) {
+      const cleanPath = path.replace(/^(\.\/|\/)/, '');
+      const cleanBase = this.assetsBaseUrl.endsWith('/') ? this.assetsBaseUrl : this.assetsBaseUrl + '/';
+      return cleanBase + cleanPath;
+    }
+    return path;
   }
 
   loadCart() {
@@ -915,7 +931,7 @@ class The1MethodStoreComponent {
         language: variant.language,
         color: variant.color,
         price: variant.price,
-        image: product.images[variant.imageIndex || 0],
+        image: this.resolveImg(product.images[variant.imageIndex || 0]),
         maxStock: variant.stock,
         quantity
       });
@@ -1055,8 +1071,8 @@ class The1MethodStoreComponent {
               ${prod.originalPrice ? `<span class="t1m-badge t1m-badge-sale">-${Math.round((1 - prod.basePrice / prod.originalPrice) * 100)}%</span>` : ''}
             </div>
 
-            <img src="${prod.images[0]}" alt="${title}" class="t1m-card-img" loading="lazy">
-            ${prod.images[1] ? `<img src="${prod.images[1]}" alt="${title}" class="t1m-card-img-hover" loading="lazy">` : ''}
+            <img src="${this.resolveImg(prod.images[0])}" alt="${title}" class="t1m-card-img" loading="lazy">
+            ${prod.images[1] ? `<img src="${this.resolveImg(prod.images[1])}" alt="${title}" class="t1m-card-img-hover" loading="lazy">` : ''}
 
             <div class="t1m-card-hover-actions">
               <button class="t1m-btn-quick-view" data-store-view="${prod.id}">
@@ -1120,12 +1136,12 @@ class The1MethodStoreComponent {
       <div class="t1m-modal-grid">
         <div>
           <div class="t1m-gallery-main">
-            <img src="${prod.images[this.activeGalleryImgIndex] || prod.images[0]}" alt="${title}">
+            <img src="${this.resolveImg(prod.images[this.activeGalleryImgIndex] || prod.images[0])}" alt="${title}">
           </div>
           <div class="t1m-gallery-thumbs">
             ${prod.images.map((img, idx) => `
               <div class="t1m-gallery-thumb ${idx === this.activeGalleryImgIndex ? 'active' : ''}" data-thumb="${idx}">
-                <img src="${img}" alt="Thumb ${idx}">
+                <img src="${this.resolveImg(img)}" alt="Thumb ${idx}">
               </div>
             `).join('')}
           </div>
